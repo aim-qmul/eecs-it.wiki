@@ -1,4 +1,4 @@
-Edit your config file `~/.ssh/config` as follows:  
+Edit your config file `~/.ssh/config` as follows, where `aa00` should be replaced with your eecs username:  
 ```
   Host frank
     HostName frank.eecs.qmul.ac.uk
